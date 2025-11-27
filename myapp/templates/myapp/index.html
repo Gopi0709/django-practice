@@ -1,0 +1,12 @@
+{% extends "myapp/base.html" %}
+{% block body %}
+<ul>
+    {% for item in item_list %}
+    <li>
+        <a href="{% url 'myapp:details' item.id %}">
+             {{ item.item_name }} -> {{ item.item_price }} -> {{ item.item_desc }}
+        </a>
+    </li>
+    {% endfor %}
+</ul>   
+{% endblock %}
